@@ -1,0 +1,26 @@
+/* Minimal, clean layout for portfolio single */
+.portfolio-single .ppt-featured-image {
+    margin: 1rem 0;
+}
+.portfolio-single .ppt-featured-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.portfolio-single .ppt-project-info {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 1rem;
+}
+.portfolio-single .ppt-project-info li {
+    margin-bottom: 0.25rem;
+}
+.portfolio-single .ppt-taxonomies p {
+    margin: 0.25rem 0;
+}
+@media (max-width: 600px) {
+    .portfolio-single .entry-title {
+        font-size: 1.6rem;
+        line-height: 1.2;
+    }
+}
